@@ -1,0 +1,22 @@
+{
+  "name": "chatgpt-clone-backend",
+  "version": "1.0.0",
+  "description": "Backend API for ChatGPT-style application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "chatgpt",
+    "api",
+    "express",
+    "node"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
